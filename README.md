@@ -1,6 +1,6 @@
 # AMR John the Ballerina II
 
-A 2-DOF polar drawing robot built for the Applied Medical Robotics module at King's College London. It has to reach anywhere on a 78 x 78 mm page.
+A 2-DOF polar parallel drawing robot built for the Applied Medical Robotics module at King's College London. It has to reach anywhere on a 78 x 78 mm page.
 
 - **Joint 1:** an EMG30 gearmotor rotates the whole carrier plate about the base axis.
 - **Joint 2:** a Pololu 250:1 micro gearmotor drives a printed worm. The worm turns a pair of meshed 15-tooth gears on a five-bar scissor linkage, so the pencil moves straight in and out along the centre line.
