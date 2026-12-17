@@ -11,9 +11,10 @@ These are the STL files for the parts on the finished robot. Everything was prin
 | Folder | File | Part | Notes |
 |---|---|---|---|
 | `base` | `emg30_holder_tutu.stl` | EMG30 holder with tutu skirt | The EMG30 is held by a top plate screwed into its M3 face holes. It has protractor and side notches for reading the arm angle. |
-| `drive` | `carrier_plate.stl` | Carrier plate | Sits on the EMG30 shaft (D-bore). It has plain 3.1 mm pivot holes for M3 screws, a worm cradle and a motor saddle. |
-| `drive` | `worm.stl` | Worm | 10.9 mm core, +0.10 thread, 60 degree runout. The one on the robot was printed with a 0.2 mm nozzle. |
-| `drive` | `carrier_cover.stl` | Carrier cover | Clips over the micro motor and worm. |
+| `carrier_plate` | `carrier_plate.stl` | Carrier plate | Sits on the EMG30 shaft (D-bore). It has plain 3.1 mm pivot holes for M3 screws, a worm cradle and a motor saddle. |
+| `carrier_plate` | `worm.stl` | Worm | 10.9 mm core, +0.10 thread, 60 degree runout. The one on the robot was printed with a 0.2 mm nozzle. |
+| `carrier_plate` | `carrier_cover.stl` | Carrier cover | Clips over the micro motor and worm. |
+| `carrier_plate` | `head_screw.stl` | Head screw | Holds the clay head on. |
 | `arms` | `lower_arms.stl` | Lower arms (x2, left and right) | 15-tooth module 1 gears, bow stoppers, bearing posts and 3.1 mm cap screw holes. |
 | `arms` | `upper_arms.stl` | Upper arms (x2) | Bearing pocket at the elbow, pen hole at the tip. |
 | `arms` | `arm_caps_x2.stl` | Bearing caps (x2) | Screw onto the lower arm posts to hold the bearings. |
@@ -23,7 +24,6 @@ These are the STL files for the parts on the finished robot. Everything was prin
 | `electronics_box` | `box_right_panel.stl` | Right panel | Curved panel. |
 | `electronics_box` | `box_back_panel.stl` | Back panel | |
 | `electronics_box` | `box_lid.stl` | Lid | Slides on. |
-| `decoration` | `head_screw.stl` | Head screw | Holds the clay head on. |
 
 ## Bought parts
 
